@@ -1,0 +1,50 @@
+{
+  "name": "key-correction",
+  "version": "1.0.0",
+  "description": "Convert text between English and Thai keyboard layouts",
+  "author": "TiwPhiraphan",
+  "license": "MIT",
+  "homepage": "https://github.com/TiwPhiraphan/key-correction",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TiwPhiraphan/key-correction.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TiwPhiraphan/key-correction/issues"
+  },
+  "keywords": [
+    "thai",
+    "keyboard",
+    "layout",
+    "conversion"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "export": "bun build.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5",
+    "tsup": "^8.5.1"
+  }
+}
